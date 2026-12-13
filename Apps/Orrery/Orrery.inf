@@ -1,0 +1,28 @@
+[Defines]
+  INF_VERSION = 0x0001001B
+  BASE_NAME = Orrery
+  FILE_GUID = 34E0E238-F656-4FF3-A149-943098DC1A2B
+  MODULE_TYPE = UEFI_APPLICATION
+  VERSION_STRING = 4.1
+  ENTRY_POINT = UefiMain
+
+[Sources]
+  Main.c
+  Scene.h
+  Scene.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  MemoryAllocationLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+
+[BuildOptions]
+  GCC:RELEASE_CLANGPDB_X64_CC_FLAGS = -O2 -fno-math-errno

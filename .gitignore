@@ -1,0 +1,7 @@
+*.log
+**/esp/
+**/captures/
+**/__pycache__/
+*.pdb
+*.obj
+.vs/
